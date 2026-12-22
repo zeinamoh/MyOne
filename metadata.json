@@ -1,0 +1,6 @@
+{
+  "name": "MyOne",
+  "description": "Cross-platform personal productivity hub for Tasks, ToDo Lists, Passwords, Contacts, Ideas, and C++ Code Snippets with backup, Excel/CSV import mapping, and PDF printing.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

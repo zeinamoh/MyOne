@@ -1,0 +1,81 @@
+name: myone
+description: MyOne - Cross-platform personal productivity hub for Windows and Android with Drift SQLite3 and Google Drive sync.
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.4.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+
+  # State Management & Utilities
+  provider: ^6.1.2
+  intl: ^0.19.0
+  uuid: ^4.5.1
+  shared_preferences: ^2.3.3
+
+  # Local Database (Drift + SQLite3)
+  drift: ^2.22.1
+  sqlite3: ^2.6.0
+  sqlite3_flutter_libs: ^0.5.26
+  path_provider: ^2.1.5
+  path: ^1.9.0
+
+  # Desktop Window Management (Windows centered startup)
+  window_manager: ^0.4.3
+
+  # Google Drive Cloud Sync
+  google_sign_in: ^6.2.2
+  googleapis: ^13.2.0
+  googleapis_auth: ^1.6.0
+  http: ^1.2.2
+  extension_google_sign_in_as_googleapis_auth: ^2.0.12
+
+  # Android Native Contacts
+  flutter_contacts: ^1.1.9+2
+  permission_handler: ^11.3.1
+
+  # Circuit Camera & Gallery Image Picker
+  image_picker: ^1.1.2
+
+  # Code Syntax Highlighting (C++)
+  flutter_highlight: ^0.7.0
+  highlight: ^0.7.0
+  flutter_code_editor: ^0.3.2
+
+  # Data Import / Export (Excel & CSV) & File Picking
+  excel: ^4.0.6
+  csv: ^6.0.0
+  file_picker: ^8.1.4
+  share_plus: ^10.1.2
+
+  # PDF Generation & Printing
+  pdf: ^3.11.1
+  printing: ^5.13.4
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+  drift_dev: ^2.22.1
+  build_runner: ^2.4.13
+  flutter_launcher_icons: ^0.14.2
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/icons/MyOne.png
+
+# App Icon Configuration (Windows EXE & Android)
+# Copy "D:\App Icons\MyOne.png" into assets/icons/MyOne.png or reference absolute path on Windows build host:
+flutter_launcher_icons:
+  android: true
+  ios: false
+  image_path: "D:\\App Icons\\MyOne.png"
+  windows:
+    generate: true
+    image_path: "D:\\App Icons\\MyOne.png"
+    icon_size: 256
